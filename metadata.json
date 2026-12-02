@@ -1,0 +1,6 @@
+{
+  "name": "Paket Tahunan – Iuran Harian",
+  "description": "Aplikasi manajemen paket tabungan tahunan, iuran harian anggota, komisi reseller, kas dan rekening bank, serta perencanaan pembelanjaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
